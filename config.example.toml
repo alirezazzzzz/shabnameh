@@ -1,0 +1,15 @@
+# Shabnameh v2 example config
+zone = "t1.example.net"
+zones = ["t1.example.net", "t2.example.org"]
+secret = "change-me-strong-secret"
+mode = "aaaa"
+rrset_cap = 8
+pipeline = 8
+duplicate = false
+compress = true
+name_budget = 248
+label_mode = "lowent"
+max_qps = 0
+resolvers = ["10.0.0.1:53", "10.0.0.2:53"]
+listen = ":53"
+proxy = "127.0.0.1:1080"
